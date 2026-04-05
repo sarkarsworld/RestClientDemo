@@ -1,0 +1,36 @@
+RestClient :-
+Spring Framework 6.1 introduces RestClient, a new synchronous HTTP client designed as the modern successor
+to RestTemplate. It provides a fluent, functional-style API similar to WebClient while maintaining the blocking
+nature and underlying infrastructure of RestTemplate.
+
+Key Features of RestClient :-
+Fluent API: Replaces the many overloaded methods of RestTemplate with a readable, method-chaining style.
+Infrastructure Reuse: Uses the same HttpMessageConverters, ClientHttpRequestFactory, and interceptors as RestTemplate, making migration straightforward.
+Declarative Support: Can be used as the backend for HTTP Service Interfaces (annotated with @HttpExchange), a feature previously reserved for WebClient.
+Built-in Error Handling: Uses an onStatus method to define custom error-handling logic based on HTTP status codes.
+No Reactive Dependency: Unlike WebClient, it does not require the spring-boot-starter-webflux or Project Reactor dependencies, keeping your application lightweight
+
+
+Why Use It?
+While RestTemplate is now considered feature-complete
+(meaning it will receive no new features and is planned for future deprecation),
+RestClient is the path forward for blocking applications. It integrates better with modern Java features
+like Virtual Threads and is the recommended choice for Spring Boot 3.2+ users who don't need a reactive stack.
+
+
+Spring Official Documentations links :-
+---------------------------------------------
+New in Spring 6.1: RestClient
+https://spring.io/blog/2023/07/13/new-in-spring-6-1-restclient
+
+REST Clients
+https://docs.spring.io/spring-framework/reference/integration/rest-clients.html
+
+
+
+
+Vedio Tutorial links :-
+------------------------------
+RestClient in Spring Boot 3.2 | by Durgesh
+https://www.youtube.com/watch?v=KnSwxkToBFg
+
